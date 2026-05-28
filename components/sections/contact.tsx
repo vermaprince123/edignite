@@ -6,7 +6,8 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
 import { useState, useRef } from "react";
 import HCaptcha from "@hcaptcha/react-hcaptcha";
-import { Mail, Phone, MapPin, Send, MessageSquare, User, Clock, CheckCircle, XCircle } from "lucide-react";
+import Image from "next/image";
+import { Mail, Phone, MapPin, Send, MessageSquare, User, Clock, CheckCircle, XCircle, Star } from "lucide-react";
 import { ngoInfo } from "@/lib/data";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -196,6 +197,26 @@ export function Contact() {
                     </div>
                   </div>
                 </div>
+              </CardContent>
+            </Card>
+
+            <Card className="border bg-white dark:bg-card">
+              <CardContent className="p-6 flex flex-col items-center text-center gap-4">
+                <div className="flex items-center gap-2">
+                  <Star className="h-5 w-5 fill-yellow-400 text-yellow-400" />
+                  <h3 className="font-semibold text-lg">Rate Us on Google</h3>
+                </div>
+                <p className="text-sm text-muted-foreground">
+                  Scan the QR code to leave us a review on Google and help more people discover our work.
+                </p>
+                <Image
+                  src="/google-review-qr.png"
+                  alt="Scan to review Edignite Educational and Charitable Trust on Google"
+                  width={200}
+                  height={200}
+                  className="rounded-xl"
+                />
+                <p className="text-xs text-muted-foreground font-medium">Edignite Educational and Charitable Trust</p>
               </CardContent>
             </Card>
           </motion.div>
