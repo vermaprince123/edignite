@@ -128,8 +128,15 @@ export function Footer() {
                 </a>
               </li>
               <li className="flex items-start gap-2 text-sm text-muted-foreground">
-                <MapPin className="h-4 w-4 mt-0.5 text-primary" />
-                <span>{ngoInfo.address}</span>
+                <MapPin className="h-4 w-4 mt-0.5 text-primary shrink-0" />
+                <a
+                  href="https://maps.google.com/?q=Surat,Gujarat,India"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-primary transition-colors"
+                >
+                  {ngoInfo.address}
+                </a>
               </li>
             </ul>
           </div>

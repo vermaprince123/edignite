@@ -203,6 +203,12 @@ export function Blog() {
         </motion.div>
 
         {/* Blog Posts Grid */}
+        {blogPosts.length === 0 ? (
+          <div className="text-center py-20 text-muted-foreground">
+            <BookOpen className="h-12 w-12 mx-auto mb-4 opacity-30" />
+            <p className="text-lg font-medium">No posts yet — check back soon!</p>
+          </div>
+        ) : (
         <motion.div
           variants={containerVariants}
           initial="hidden"
@@ -330,6 +336,7 @@ export function Blog() {
             );
           })}
         </motion.div>
+        )}
 
         {/* Call to Action */}
         <motion.div

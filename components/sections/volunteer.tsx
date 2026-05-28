@@ -41,6 +41,7 @@ export function Volunteer() {
     reset,
   } = useForm<VolunteerFormData>({
     resolver: zodResolver(volunteerSchema),
+    mode: "onChange",
   });
 
   const onHCaptchaChange = (token: string | null) => {
@@ -58,7 +59,7 @@ export function Volunteer() {
         setTimeout(() => {
           setSubmitStatus("idle");
           setSubmitMessage("");
-        }, 3000);
+        }, 8000);
         return;
       }
       
@@ -92,7 +93,7 @@ export function Volunteer() {
         setTimeout(() => {
           setSubmitStatus("idle");
           setSubmitMessage("");
-        }, 5000);
+        }, 8000);
       } else {
         throw new Error(result.message || "Failed to send application");
       }
@@ -107,7 +108,7 @@ export function Volunteer() {
       setTimeout(() => {
         setSubmitStatus("idle");
         setSubmitMessage("");
-      }, 5000);
+      }, 8000);
     }
   };
 
@@ -170,7 +171,7 @@ export function Volunteer() {
                   const Icon = benefit.icon;
                   return (
                     <div key={index} className="flex items-start gap-4">
-                      <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0">
+                      <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
                         <Icon className="h-6 w-6 text-primary" />
                       </div>
                       <div>
@@ -281,14 +282,14 @@ export function Volunteer() {
                   {/* Submit Status Messages */}
                   {submitStatus === "success" && (
                     <div className="flex items-center gap-2 p-3 rounded-md bg-green-50 dark:bg-green-900/20 border border-green-200 dark:border-green-800 text-green-800 dark:text-green-200">
-                      <CheckCircle className="h-5 w-5 flex-shrink-0" />
+                      <CheckCircle className="h-5 w-5 shrink-0" />
                       <p className="text-sm">{submitMessage}</p>
                     </div>
                   )}
 
                   {submitStatus === "error" && (
                     <div className="flex items-center gap-2 p-3 rounded-md bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 text-red-800 dark:text-red-200">
-                      <XCircle className="h-5 w-5 flex-shrink-0" />
+                      <XCircle className="h-5 w-5 shrink-0" />
                       <p className="text-sm">{submitMessage}</p>
                     </div>
                   )}

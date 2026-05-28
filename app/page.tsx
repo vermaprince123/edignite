@@ -13,12 +13,13 @@ import { Events } from "@/components/sections/events";
 import { Blog } from "@/components/sections/blog";
 import { Volunteer } from "@/components/sections/volunteer";
 import { Contact } from "@/components/sections/contact";
+import { FloatingVolunteerCTA } from "@/components/floating-volunteer-cta";
 
 export default function Home() {
   return (
     <div className="min-h-screen flex flex-col">
       <Navbar />
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         <Hero />
         {/* <HeroBanner /> */}
 <About />
@@ -32,6 +33,7 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
+      <FloatingVolunteerCTA />
     </div>
   );
 }

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   BookOpen,
@@ -33,6 +33,19 @@ const programIcons: Record<string, any> = {
 export function Programs() {
   const { t } = useLanguage();
   const [lightboxSrc, setLightboxSrc] = useState<string | null>(null);
+  const [loadedImages, setLoadedImages] = useState<Set<string>>(new Set());
+
+  const handleImageLoad = useCallback((src: string) => {
+    setLoadedImages((prev) => new Set(prev).add(src));
+  }, []);
+
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setLightboxSrc(null);
+    };
+    if (lightboxSrc) document.addEventListener("keydown", handleKeyDown);
+    return () => document.removeEventListener("keydown", handleKeyDown);
+  }, [lightboxSrc]);
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -86,7 +99,7 @@ export function Programs() {
                   <Card className="h-full border hover:border-primary/50 transition-all duration-300 hover:shadow-xl group overflow-hidden flex flex-col">
                     {image ? (
                       <div
-                        className="relative w-full h-52 overflow-hidden cursor-zoom-in"
+                        className={`relative w-full h-52 overflow-hidden cursor-zoom-in ${!loadedImages.has(image) ? "bg-muted animate-pulse" : ""}`}
                         onClick={() => setLightboxSrc(image)}
                       >
                         <Image
@@ -94,6 +107,7 @@ export function Programs() {
                           alt={t(`programs.${key}.title`)}
                           fill
                           className="object-cover transition-transform duration-500 group-hover:scale-105"
+                          onLoad={() => handleImageLoad(image)}
                         />
                         <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center">
                           <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-white/90 dark:bg-black/80 rounded-full p-2 shadow-lg">

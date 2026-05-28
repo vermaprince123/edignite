@@ -3,6 +3,7 @@
 import * as React from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -27,16 +28,20 @@ const navItems = [
 
 export function Navbar() {
   const { t } = useLanguage();
+  const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = React.useState(false);
   const [scrolled, setScrolled] = React.useState(false);
 
   React.useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 20);
-    };
+    const handleScroll = () => setScrolled(window.scrollY > 20);
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  React.useEffect(() => {
+    document.body.style.overflow = mobileMenuOpen ? "hidden" : "";
+    return () => { document.body.style.overflow = ""; };
+  }, [mobileMenuOpen]);
 
   return (
     <motion.nav
@@ -50,6 +55,12 @@ export function Navbar() {
           : "bg-background/80 backdrop-blur supports-[backdrop-filter]:bg-background/60"
       )}
     >
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:bg-primary focus:text-primary-foreground focus:rounded-md focus:text-sm focus:font-medium"
+      >
+        Skip to content
+      </a>
       <div className="container mx-auto px-4">
         <div className="flex h-16 items-center justify-between">
           <Link
@@ -73,16 +84,26 @@ export function Navbar() {
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-4">
-            {navItems.map((item) => (
-              <Link
-                key={item.key}
-                href={item.href}
-                className="text-sm font-medium text-foreground/80 hover:text-primary transition-colors relative group"
-              >
-                {t(`nav.${item.key}`)}
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full" />
-              </Link>
-            ))}
+            {navItems.map((item) => {
+              const isActive = pathname === item.href;
+              return (
+                <Link
+                  key={item.key}
+                  href={item.href}
+                  className={cn(
+                    "text-sm font-medium transition-colors relative group",
+                    isActive ? "text-primary" : "text-foreground/80 hover:text-primary"
+                  )}
+                  aria-current={isActive ? "page" : undefined}
+                >
+                  {t(`nav.${item.key}`)}
+                  <span className={cn(
+                    "absolute bottom-0 left-0 h-0.5 bg-primary transition-all",
+                    isActive ? "w-full" : "w-0 group-hover:w-full"
+                  )} />
+                </Link>
+              );
+            })}
             <LanguageSwitcher />
             <ThemeToggle />
           </div>
@@ -113,16 +134,25 @@ export function Navbar() {
             exit={{ opacity: 0, height: 0 }}
             className="md:hidden py-4 space-y-2 border-t"
           >
-            {navItems.map((item) => (
-              <Link
-                key={item.key}
-                href={item.href}
-                className="block px-3 py-2 text-sm font-medium text-foreground/80 hover:text-foreground hover:bg-accent rounded-md transition-colors"
-                onClick={() => setMobileMenuOpen(false)}
-              >
-                {t(`nav.${item.key}`)}
-              </Link>
-            ))}
+            {navItems.map((item) => {
+              const isActive = pathname === item.href;
+              return (
+                <Link
+                  key={item.key}
+                  href={item.href}
+                  className={cn(
+                    "block px-3 py-2 text-sm font-medium rounded-md transition-colors",
+                    isActive
+                      ? "text-primary bg-primary/10 font-semibold"
+                      : "text-foreground/80 hover:text-foreground hover:bg-accent"
+                  )}
+                  aria-current={isActive ? "page" : undefined}
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  {t(`nav.${item.key}`)}
+                </Link>
+              );
+            })}
           </motion.div>
         )}
       </div>

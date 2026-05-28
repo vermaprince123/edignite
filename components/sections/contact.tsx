@@ -43,6 +43,7 @@ export function Contact() {
     reset,
   } = useForm<ContactFormData>({
     resolver: zodResolver(contactSchema),
+    mode: "onChange",
   });
 
   const onHCaptchaChange = (token: string | null) => {
@@ -60,7 +61,7 @@ export function Contact() {
         setTimeout(() => {
           setSubmitStatus("idle");
           setSubmitMessage("");
-        }, 3000);
+        }, 8000);
         return;
       }
       
@@ -93,7 +94,7 @@ export function Contact() {
         setTimeout(() => {
           setSubmitStatus("idle");
           setSubmitMessage("");
-        }, 5000);
+        }, 8000);
       } else {
         throw new Error(result.message || "Failed to send message");
       }
@@ -108,7 +109,7 @@ export function Contact() {
       setTimeout(() => {
         setSubmitStatus("idle");
         setSubmitMessage("");
-      }, 5000);
+      }, 8000);
     }
   };
 
