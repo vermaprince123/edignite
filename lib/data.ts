@@ -30,7 +30,6 @@ export const programs = [
     color: "from-purple-500 to-indigo-500",
     stats: "10 May 2026 | 9:30 AM | Online",
     image: "/gallery/ai-session.jpeg",
-    pdf: "/Prize_Details_Rules.pdf",
     sponsor: {
       name: "Campus X",
       logo: "/gallery/sponser.jpeg",
@@ -526,15 +525,25 @@ export const members = [
   {
     id: 1,
     name: "Prince",
-    role: "Founder",
+    role: "Founder & Chair",
     description: "Software Developer at OneAssist",
     image: "/gallery/prince.png",
     email: "princevermasrcc@gmail.com",
     linkedin: "https://www.linkedin.com/in/prince-verma-edignite/",
     instagram: "",
   },
-  {
+   {
     id: 2,
+    name: "Vishal",
+    role: "Co-Founder & Co-Chair",
+    description: "IIT JEE Coach, Allen Career Institute",
+    image: "/gallery/vishal.png",
+    email: "vishalsirsvnit@gmail.com",
+    linkedin: "https://www.linkedin.com/in/vishal-sachan-svnit/",
+    instagram: "",
+  },
+  {
+    id: 3,
     name: "Heer",
     role: "Secretary",
     description: "Software Developer, Google",
@@ -544,7 +553,17 @@ export const members = [
     instagram: "",
   },
   {
-    id: 3,
+    id: 4,
+    name: "Sarita",
+    role: "Treasurer",
+    description: "Probationary Officer, State Bank of India",
+    image: "/gallery/sarita.png",
+    email: "99saritayadav99@gmail.com",
+    linkedin: "https://www.linkedin.com/company/edignite-ngo",
+    instagram: "",
+  },
+  {
+    id: 5,
     name: "Harsh",
     role: "Volunteer Coordinator",
     description: "National Physics Laboratory (AIR 82 - CSIR NET)",
@@ -554,7 +573,7 @@ export const members = [
     instagram: "",
   },
   {
-    id: 4,
+    id: 6,
     name: "Sachin",
     role: "Volunteer Coordinator",
     description: "Masters of Physics from NIT Surat",
@@ -564,7 +583,7 @@ export const members = [
     instagram: "",
   },
   {
-    id: 5,
+    id: 7,
     name: "Bhavya",
     role: "Volunteer Coordinator",
     description: "Masters of Physics from NIT Surat",
@@ -574,7 +593,7 @@ export const members = [
     instagram: "",
   },
   {
-    id: 6,
+    id: 8,
     name: "Aman",
     role: "Volunteer Coordinator",
     description: "Chemical Engineer (B.Tech.), NIT Surat",
@@ -584,7 +603,7 @@ export const members = [
     instagram: "amanvataliya@gmail.com",
   },
   {
-    id: 7,
+    id: 9,
     name: "Vidhan Gauswami",
     role: "Volunteer Coordinator",
     description: "Electrical Engineer (B.Tech.), NIT Surat",

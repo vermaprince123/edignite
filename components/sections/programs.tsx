@@ -11,11 +11,9 @@ import {
   HeartHandshake,
   Brain,
   X,
-  Download,
   ZoomIn,
 } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
 import { programs } from "@/lib/data";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { useLanguage } from "@/lib/language-context";
@@ -91,7 +89,6 @@ export function Programs() {
               const key = (program as any).programKey as string;
               const Icon = programIcons[key] || BookOpen;
               const image = (program as any).image as string | undefined;
-              const pdf = (program as any).pdf as string | undefined;
               const sponsor = (program as any).sponsor as { name: string; logo: string } | undefined;
 
               return (
@@ -153,27 +150,6 @@ export function Programs() {
                             <p className="text-sm font-semibold">{sponsor.name}</p>
                           </div>
                         </div>
-                      )}
-
-                      {pdf && (
-                        <a
-                          href={pdf}
-                          download
-                          className="inline-flex items-center gap-2 text-sm font-medium text-primary border border-primary/40 rounded-lg px-4 py-2 hover:bg-primary hover:text-primary-foreground transition-all duration-200 w-fit"
-                        >
-                          <Download className="h-4 w-4" />
-                          Prize Details &amp; Rules
-                        </a>
-                      )}
-
-                      {key === "aiSession" && (
-                        <Link
-                          href="/programs/ai-webinar-quiz"
-                          className="inline-flex items-center gap-2 text-sm font-medium bg-primary text-primary-foreground rounded-lg px-4 py-2 hover:opacity-90 transition-all duration-200 w-fit"
-                        >
-                          <Brain className="h-4 w-4" />
-                          Take Pre-Assessment Quiz
-                        </Link>
                       )}
                     </CardContent>
                   </Card>
