@@ -3,13 +3,13 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Programmes",
   description:
-    "Edignite's upcoming mentorship programmes for underprivileged children in Surat, Gujarat — Be the Spark and Each One Teach One.",
+    "Be the Spark, Edignite's free life skills mentoring programme for students, is now open to volunteer mentors and schools.",
   keywords: [
     "Edignite programmes",
     "mentorship programme Surat",
     "mentorship underprivileged children",
     "Be the Spark",
-    "Each One Teach One",
+    // "Each One Teach One", // TODO: Uncomment when the Each One Teach One programme details have been decided
     "NGO programmes India",
   ],
   alternates: {
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Our Programmes — Edignite NGO",
     description:
-      "Be the Spark and Each One Teach One: mentorship programmes for children in Surat, coming soon from Edignite.",
+      "Be the Spark is now open to volunteer mentors and schools.",
     url: "https://edignitengo.org/programs",
     type: "website",
   },

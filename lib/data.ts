@@ -22,17 +22,12 @@ export const ngoInfo = {
 
 // Titles and text for programmes, initiatives and past events live in
 // lib/translations.ts, under the matching key.
-export type ProgrammeKey = "beTheSpark" | "eachOneTeachOne";
+export const upcomingProgrammes = ["eachOneTeachOne"];
 
-export interface Programme {
-  key: ProgrammeKey;
-  comingSoon: boolean;
-}
-
-export const programmes: Programme[] = [
-  { key: "beTheSpark", comingSoon: true },
-  { key: "eachOneTeachOne", comingSoon: true },
-];
+export const sparkFacilitator = {
+  image: "/be-the-spark/tushar-patel.jpg",
+  linkedin: "https://www.linkedin.com/in/tushar-patel-603b65/",
+};
 
 export type InitiativeKey =
   | "mentorship"
