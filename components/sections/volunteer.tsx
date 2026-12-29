@@ -136,7 +136,7 @@ export function Volunteer() {
   ];
 
   return (
-    <section id="volunteer" className="py-24 md:py-32 bg-background">
+    <section id="volunteer" className="py-24 md:py-32 bg-background overflow-x-clip">
       <div className="container mx-auto px-4">
         <motion.div
           initial={{ opacity: 0, y: 30 }}

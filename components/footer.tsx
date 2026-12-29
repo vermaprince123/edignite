@@ -25,6 +25,7 @@ export function Footer() {
     quickLinks: [
       { nameKey: "about", href: "/about" },
       { nameKey: "programs", href: "/programs" },
+      { nameKey: "initiatives", href: "/initiatives" },
       { nameKey: "getInvolved", href: "/volunteer" },
       { nameKey: "contact", href: "/contact" },
     ],
@@ -87,7 +88,7 @@ export function Footer() {
                     href={link.href}
                     className="text-sm text-muted-foreground hover:text-primary transition-colors"
                   >
-                    {link.nameKey === "getInvolved" ? t(`${link.nameKey}`) : t(`nav.${link.nameKey}`)}
+                    {link.nameKey === "getInvolved" ? t("footer.getInvolved") : t(`nav.${link.nameKey}`)}
                   </Link>
                 </li>
               ))}
@@ -104,7 +105,7 @@ export function Footer() {
                     href={link.href}
                     className="text-sm text-muted-foreground hover:text-primary transition-colors"
                   >
-                    {link.nameKey === "contact" ? t(`${link.nameKey}`) : t(`nav.${link.nameKey}`)}
+                    {t(`nav.${link.nameKey}`)}
                   </Link>
                 </li>
               ))}

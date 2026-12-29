@@ -1,10 +1,11 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Images } from "lucide-react";
 import { galleryImages, galleryCategories } from "@/lib/data";
-import { Card, CardContent } from "@/components/ui/card";
+import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/lib/language-context";
 
@@ -40,20 +41,6 @@ export function Gallery() {
     return acc;
   }, {} as Record<string, number>);
 
-  const getCategoryGradient = (category: string) => {
-    const gradients: Record<string, string> = {
-      education: "from-primary/20 to-primary/10",
-      arts: "from-primary/25 to-primary/15",
-      events: "from-primary/20 to-primary/10",
-      sports: "from-primary/25 to-primary/15",
-      community: "from-primary/20 to-primary/10",
-      achievements: "from-primary/25 to-primary/15",
-      distribution: "from-primary/20 to-primary/10",
-      meetups: "from-primary/25 to-primary/15",
-    };
-    return gradients[category] || "from-primary/20 to-primary/10";
-  };
-
   return (
     <section id="gallery" className="py-24 md:py-32 bg-background">
       <div className="container mx-auto px-4">
@@ -80,33 +67,30 @@ export function Gallery() {
           viewport={{ once: true }}
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12"
         >
-          {previewImages.map((image) => {
-            const gradient = getCategoryGradient(image.category);
-            
-            return (
-              <motion.div key={image.id} variants={itemVariants}>
-                <Link href="/gallery">
-                  <Card className="group h-64 border hover:border-primary/50 transition-all duration-300 hover:shadow-xl overflow-hidden cursor-pointer relative">
-                    <div className={`h-full bg-gradient-to-br ${gradient} border border-border relative overflow-hidden`}>
-                      <div className="absolute inset-0 bg-muted/50 group-hover:bg-muted/30 transition-colors" />
-                      <div className="absolute inset-0 flex items-center justify-center">
-                        <Images className="h-16 w-16 text-primary/40 group-hover:text-primary/60 transition-colors" />
-                      </div>
-                      <div className="absolute bottom-0 left-0 right-0 p-5 bg-gradient-to-t from-background/95 to-transparent">
-                        <h3 className="text-foreground font-semibold text-lg mb-1">{image.title}</h3>
-                        <p className="text-muted-foreground text-sm">{image.description}</p>
-                      </div>
-                      <div className="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity">
-                        <div className="bg-primary/90 backdrop-blur-sm rounded-full p-2">
-                          <Images className="h-4 w-4 text-primary-foreground" />
-                        </div>
-                      </div>
+          {previewImages.map((image) => (
+            <motion.div key={image.id} variants={itemVariants}>
+              <Link href="/gallery">
+                <Card className="group h-64 p-0 border hover:border-primary/50 transition-all duration-300 hover:shadow-xl overflow-hidden cursor-pointer relative bg-muted">
+                  <Image
+                    src={image.image}
+                    alt={image.title}
+                    fill
+                    sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                    className="object-cover group-hover:scale-105 transition-transform duration-300"
+                  />
+                  <div className="absolute bottom-0 left-0 right-0 p-5 pt-12 bg-gradient-to-t from-black/85 via-black/60 to-transparent">
+                    <h3 className="text-white font-semibold text-lg mb-1">{image.title}</h3>
+                    <p className="text-white/90 text-sm">{image.description}</p>
+                  </div>
+                  <div className="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity">
+                    <div className="bg-primary/90 backdrop-blur-sm rounded-full p-2">
+                      <Images className="h-4 w-4 text-primary-foreground" />
                     </div>
-                  </Card>
-                </Link>
-              </motion.div>
-            );
-          })}
+                  </div>
+                </Card>
+              </Link>
+            </motion.div>
+          ))}
         </motion.div>
 
         {/* Category Stats */}

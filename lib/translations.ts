@@ -9,7 +9,8 @@ export const translations = {
     nav: {
       home: "Home",
       about: "About",
-      programs: "Programs",
+      programs: "Programmes",
+      initiatives: "Initiatives",
       impact: "Impact",
       gallery: "Gallery",
       videos: "Videos",
@@ -64,19 +65,35 @@ export const translations = {
       kalamQuoteLabel: "Walking on of of the most powerful quotes of Dr. APJ Abdul Kalam",
       kalamQuote: "Education is the most powerful weapon which you can use to change the world.",
     },
-    // Programs Section
-    programs: {
-      title: "Our Programs",
-      subtitle: "Comprehensive programs designed to nurture creativity, build skills, and empower children for a brighter future.",
+    // Programmes Section
+    programmes: {
+      title: "Our Programmes",
+      subtitle: "Mentorship programmes for the children we work with, launching soon.",
+      comingSoon: "Coming Soon..",
+      beTheSpark: {
+        title: "Be the Spark",
+        subtitle: "Year-long mentorship programme",
+      },
+      eachOneTeachOne: {
+        title: "Each One Teach One",
+        subtitle: "1-1 mentorship experience with our kids",
+      },
+    },
+    // Ongoing Initiatives Section
+    initiatives: {
+      title: "Ongoing Initiatives",
+      subtitle: "The work we do regularly to nurture creativity, build skills, and empower children for a brighter future.",
       mentorship: {
         title: "Mentorship and Education",
         description: "Providing free mentorship and assisting underprivileged kids in their education, making them self-dependent, empowered professionals of future.",
         stats: "500+ Children mentored",
+        imageAlt: "A volunteer teaching children at a board",
       },
       creativeArts: {
         title: "Creative Arts",
         description: "Encouraging young artists in the students and making them participate in numerous art, music and dance events.",
         stats: "5+ Competitions round the year",
+        imageAlt: "Children performing on Independence Day",
       },
       onlineMentorship: {
         title: "Online Mentorship",
@@ -87,17 +104,26 @@ export const translations = {
         title: "Events and Celebrations",
         description: "Imparting the values of curiosity, helpfulness, determination, etc. through numerous celebrations, events and festivals",
         stats: "20+ events celebrated round the year",
+        imageAlt: "Children and volunteers celebrating Makarsankranti with balloons and kites",
       },
       admissions: {
         title: "School Admissions",
         description: "Enrolling underprivileged and unschooled kids to formal education, and thus helping them build a secured future",
         stats: "10+ kids enrolled till now.",
+        imageAlt: "Volunteers counselling parents and children",
       },
       distribution: {
         title: "Distribution Drives",
         description: "Helping kids with their daily needs through distribution drives of various stationery items, clothes, footwear, water bottles, etc",
         stats: "30+ distribution drives conducted till now.",
+        imageAlt: "Children holding their new books",
       },
+    },
+    // Past Events Section
+    pastEvents: {
+      title: "Past Events",
+      completed: "Completed",
+      sponsor: "Webinar Sponsor",
       aiSession: {
         title: "AI Transition Webinar",
         description: "A collaborative visionary session on the AI Transition in Industry — featuring IIT alumni, industry directors, and life coaches. Topics: AI Impact on Jobs, Future Skills, AI & Climate Change, Career Guidance Q&A.",
@@ -185,6 +211,7 @@ export const translations = {
       quickLinks: "Quick Links",
       resources: "Resources",
       contactUs: "Contact Us",
+      getInvolved: "Get Involved",
       rights: "© 2026 Edignite - Educational and Charitable Trust. All rights reserved.",
       registered: "Registered NGO | Surat, Gujarat | Founded 2019",
     },
@@ -207,6 +234,7 @@ export const translations = {
       home: "હોમ",
       about: "અમારા વિશે",
       programs: "કાર્યક્રમો",
+      initiatives: "પહેલ",
       impact: "પ્રભાવ",
       gallery: "ગેલેરી",
       videos: "વિડિયો",
@@ -248,19 +276,35 @@ export const translations = {
       kalamQuoteLabel: "ડૉ. એપીજે અબ્દુલ કલામના સૌથી શક્તિશાળી ઉદ્ધરણોમાંથી એક પર ચાલવું",
       kalamQuote: "શિક્ષણ એ સૌથી શક્તિશાળી શસ્ત્ર છે જેનો ઉપયોગ તમે વિશ્વને બદલવા માટે કરી શકો છો.",
     },
-    // Programs Section
-    programs: {
+    // Programmes Section
+    programmes: {
       title: "અમારા કાર્યક્રમો",
-      subtitle: "સર્જનાત્મકતાને પોષવા, કુશળતા બનાવવા અને બાળકોને ઉજ્જ્વળ ભવિષ્ય માટે સશક્ત બનાવવા માટે રચાયેલા વ્યાપક કાર્યક્રમો.",
+      subtitle: "અમે જેમની સાથે કામ કરીએ છીએ તે બાળકો માટેના માર્ગદર્શન કાર્યક્રમો, ટૂંક સમયમાં શરૂ થશે.",
+      comingSoon: "ટૂંક સમયમાં..",
+      beTheSpark: {
+        title: "બી ધ સ્પાર્ક (ચિનગારી બનો)",
+        subtitle: "એક વર્ષનો માર્ગદર્શન કાર્યક્રમ",
+      },
+      eachOneTeachOne: {
+        title: "ઈચ વન ટીચ વન (દરેક વ્યક્તિ એકને ભણાવે)",
+        subtitle: "અમારા બાળકો સાથે 1-1 માર્ગદર્શનનો અનુભવ",
+      },
+    },
+    // Ongoing Initiatives Section
+    initiatives: {
+      title: "ચાલુ પહેલ",
+      subtitle: "સર્જનાત્મકતાને પોષવા, કુશળતા બનાવવા અને બાળકોને ઉજ્જ્વળ ભવિષ્ય માટે સશક્ત બનાવવા અમે નિયમિતપણે કરીએ છીએ તે કાર્ય.",
       mentorship: {
         title: "માર્ગદર્શન અને શિક્ષણ",
         description: "મફત માર્ગદર્શન પ્રદાન કરવું અને ગરીબ બાળકોને તેમની શિક્ષણમાં સહાય કરવી, તેમને સ્વ-નિર્ભર, સશક્ત ભવિષ્યના વ્યવસાયીઓ બનાવવા.",
         stats: "500+ બાળકોને માર્ગદર્શન આપ્યું",
+        imageAlt: "બાળકોને બોર્ડ પર ભણાવતા સ્વયંસેવક",
       },
       creativeArts: {
         title: "સર્જનાત્મક કલા",
         description: "વિદ્યાર્થીઓમાં યુવા કલાકારોને પ્રોત્સાહન આપવું અને તેમને અસંખ્ય કલા, સંગીત અને નૃત્ય કાર્યક્રમોમાં ભાગ લેવા માટે પ્રોત્સાહન આપવું.",
         stats: "વર્ષભર 5+ સ્પર્ધાઓ",
+        imageAlt: "સ્વતંત્રતા દિવસે પ્રસ્તુતિ આપતા બાળકો",
       },
       onlineMentorship: {
         title: "ઓનલાઇન માર્ગદર્શન",
@@ -271,17 +315,26 @@ export const translations = {
         title: "કાર્યક્રમો અને ઉજવણીઓ",
         description: "જિજ્ઞાસા, મદદરૂપતા, નિર્ણયાત્મકતા વગેરેના મૂલ્યોને અસંખ્ય ઉજવણીઓ, કાર્યક્રમો અને તહેવારો દ્વારા પ્રદાન કરવા",
         stats: "વર્ષભર 20+ કાર્યક્રમો ઉજવાયા",
+        imageAlt: "ફુગ્ગા અને પતંગ સાથે મકરસંક્રાંતિ ઉજવતા બાળકો અને સ્વયંસેવકો",
       },
       admissions: {
         title: "શાળા પ્રવેશ",
         description: "ગરીબ અને અશિક્ષિત બાળકોને ઔપચારિક શિક્ષણમાં નોંધણી કરાવવી, અને આમ તેમને સુરક્ષિત ભવિષ્ય બનાવવામાં મદદ કરવી",
         stats: "હવે સુધી 10+ બાળકો નોંધાયા.",
+        imageAlt: "વાલીઓ અને બાળકોને માર્ગદર્શન આપતા સ્વયંસેવકો",
       },
       distribution: {
         title: "વિતરણ ડ્રાઇવ્સ",
         description: "વિવિધ સ્ટેશનરી વસ્તુઓ, કપડાં, પગરખાં, પાણીની બોટલો વગેરેના વિતરણ ડ્રાઇવ્સ દ્વારા બાળકોની દૈનિક જરૂરિયાતોમાં મદદ કરવી",
         stats: "હવે સુધી 30+ વિતરણ ડ્રાઇવ્સ આયોજિત કરાયા.",
+        imageAlt: "નવા પુસ્તકો સાથે બાળકો",
       },
+    },
+    // Past Events Section
+    pastEvents: {
+      title: "ભૂતકાળના કાર્યક્રમો",
+      completed: "પૂર્ણ થયું",
+      sponsor: "વેબિનાર પ્રાયોજક",
       aiSession: {
         title: "AI સંક્રમણ વેબિનાર",
         description: "ઉદ્યોગમાં AI સંક્રમણ પર એક સહયોગી દ્રષ્ટિ સત્ર — IIT ભૂતપૂર્વ, ઉદ્યોગ નિર્દેશકો અને જીવન કોચ સહ. વિષયો: નોકરીઓ પર AI ની અસર, ભવિષ્ય કૌશલ્ય, AI અને આબોહવા, કારકિર્દી Q&A.",

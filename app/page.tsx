@@ -5,7 +5,8 @@ import { Footer } from "@/components/footer";
 import { Hero } from "@/components/sections/hero";
 import { HeroBanner } from "@/components/sections/hero-banner";
 import { About } from "@/components/sections/about";
-import { Programs } from "@/components/sections/programs";
+import { Programmes } from "@/components/sections/programmes";
+import { Initiatives } from "@/components/sections/initiatives";
 import { Impact } from "@/components/sections/impact";
 import { Testimonials } from "@/components/sections/testimonials";
 import { Gallery } from "@/components/sections/gallery";
@@ -23,12 +24,13 @@ export default function Home() {
         <Hero />
         {/* <HeroBanner /> */}
 <About />
-        <Programs />
+        <Programmes />
+        <Initiatives />
         <Impact />
         <Testimonials />
         <Gallery />
         {/* <Events />  */} {/* TODO: Uncomment after dynamic implementation of events section */}
-        <Blog />
+        {/* <Blog /> */} {/* TODO: Uncomment when real stories are added */}
         <Volunteer />
         <Contact />
       </main>

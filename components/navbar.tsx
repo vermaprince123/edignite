@@ -17,12 +17,13 @@ const navItems = [
   { key: "home", href: "/" },
   { key: "about", href: "/about" },
   { key: "programs", href: "/programs" },
+  { key: "initiatives", href: "/initiatives" },
   { key: "impact", href: "/impact" },
   { key: "gallery", href: "/gallery" },
   { key: "videos", href: "/videos" },
   { key: "members", href: "/members" },
   // { key: "events", href: "/events" },
-  { key: "blog", href: "/blog" },
+  // { key: "blog", href: "/blog" }, // TODO: Uncomment when real stories are added
   { key: "contact", href: "/contact" },
 ];
 
@@ -83,7 +84,7 @@ export function Navbar() {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-4">
+          <div className="hidden xl:flex items-center space-x-4">
             {navItems.map((item) => {
               const isActive = pathname === item.href;
               return (
@@ -109,7 +110,7 @@ export function Navbar() {
           </div>
 
           {/* Mobile Menu Button */}
-          <div className="flex md:hidden items-center space-x-2">
+          <div className="flex xl:hidden items-center space-x-2">
             <LanguageSwitcher />
             <ThemeToggle />
             <Button
@@ -132,7 +133,7 @@ export function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden py-4 space-y-2 border-t"
+            className="xl:hidden py-4 space-y-2 border-t"
           >
             {navItems.map((item) => {
               const isActive = pathname === item.href;

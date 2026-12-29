@@ -25,9 +25,9 @@
   "screenshots": [],
   "shortcuts": [
     {
-      "name": "Programs",
-      "short_name": "Programs",
-      "description": "View our educational programs",
+      "name": "Programmes",
+      "short_name": "Programmes",
+      "description": "View our programmes",
       "url": "/programs",
       "icons": [{ "src": "/logo.png", "sizes": "96x96" }]
     },

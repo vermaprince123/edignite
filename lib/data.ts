@@ -20,74 +20,57 @@ export const ngoInfo = {
     "Education is the most powerful weapon which you can use to change the world.",
 };
 
-export const programs = [
+// Titles and text for programmes, initiatives and past events live in
+// lib/translations.ts, under the matching key.
+export type ProgrammeKey = "beTheSpark" | "eachOneTeachOne";
+
+export interface Programme {
+  key: ProgrammeKey;
+  comingSoon: boolean;
+}
+
+export const programmes: Programme[] = [
+  { key: "beTheSpark", comingSoon: true },
+  { key: "eachOneTeachOne", comingSoon: true },
+];
+
+export type InitiativeKey =
+  | "mentorship"
+  | "creativeArts"
+  | "onlineMentorship"
+  | "events"
+  | "admissions"
+  | "distribution";
+
+export interface Initiative {
+  key: InitiativeKey;
+  // Shows an icon panel when there is no photo
+  image?: string;
+}
+
+export const initiatives: Initiative[] = [
+  { key: "mentorship", image: "/gallery/education-1.png" },
+  { key: "creativeArts", image: "/gallery/events-10.png" },
+  { key: "onlineMentorship" },
+  { key: "events", image: "/gallery/events-8.png" },
+  { key: "admissions", image: "/gallery/events-13.png" },
+  { key: "distribution", image: "/gallery/dist-3.png" },
+];
+
+export interface PastEvent {
+  key: "aiSession";
+  image: string;
+  sponsor?: { name: string; logo: string };
+}
+
+export const pastEvents: PastEvent[] = [
   {
-    id: 1,
-    programKey: "aiSession",
-    title: "AI Transition Webinar",
-    description:
-      "A collaborative visionary session on the AI Transition in Industry — featuring IIT alumni, industry directors, and life coaches. Key topics: AI Impact on Jobs, Future Skills, AI & Climate Change, Career Guidance Q&A.",
-    color: "from-purple-500 to-indigo-500",
-    stats: "10 May 2026 | 9:30 AM | Online",
+    key: "aiSession",
     image: "/gallery/ai-session.jpeg",
     sponsor: {
       name: "Campus X",
       logo: "/gallery/sponser.jpeg",
     },
-  },
-  {
-    id: 2,
-    programKey: "mentorship",
-    title: "Mentorship and Education",
-    description:
-      "Providing free mentorship and assisting underprivileged kids in their education, making them self-dependent, empowered professionals of future.",
-    color: "from-blue-500 to-cyan-500",
-    stats: "500+ Children mentored",
-  },
-  {
-    id: 3,
-    programKey: "creativeArts",
-    title: "Creative Arts",
-    description:
-      "Encouraging young artists in the srtudents and making them participate in numerous art, music and dance events.",
-    color: "from-pink-500 to-rose-500",
-    stats: "5+ Competitions round the year",
-  },
-  {
-    id: 4,
-    programKey: "onlineMentorship",
-    title: "Online Mentorship",
-    description:
-      "Shaping the future of students by connecting them with industry experts through online mentorship programme",
-    color: "from-orange-500 to-yellow-500",
-    stats: "60+ sessions conducted",
-  },
-  {
-    id: 5,
-    programKey: "events",
-    title: "Events and Celebrations",
-    description:
-      "Imparting the values of curiosity, helpfulness, determination, etc. through numerous celebrations, events and festivals",
-    color: "from-teal-500 to-blue-500",
-    stats: "20+ events celebrated round the year",
-  },
-  {
-    id: 6,
-    programKey: "admissions",
-    title: "School Admissions",
-    description:
-      "Enrolling underprivileged and unschooled kids to formal education, and thus helping them build a secured future",
-    color: "from-teal-500 to-blue-500",
-    stats: "10+ kids enrolled till now.",
-  },
-  {
-    id: 7,
-    programKey: "distribution",
-    title: "Distribution Drives",
-    description:
-      "Helping kids with their daily needs through distribution drives of various stationery items, clothes, footwear, water bottles, etc",
-    color: "from-teal-500 to-blue-500",
-    stats: "30+ distribution drives conducted till now.",
   },
 ];
 

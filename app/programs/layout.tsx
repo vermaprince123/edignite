@@ -1,24 +1,24 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Programs",
+  title: "Programmes",
   description:
-    "Explore Edignite's programs — free mentorship, creative arts, online sessions, school admissions support, and distribution drives for underprivileged children in Surat, Gujarat.",
+    "Edignite's upcoming mentorship programmes for underprivileged children in Surat, Gujarat — Be the Spark and Each One Teach One.",
   keywords: [
-    "Edignite programs",
-    "free education programs Surat",
+    "Edignite programmes",
+    "mentorship programme Surat",
     "mentorship underprivileged children",
-    "school admission NGO",
-    "creative arts program Gujarat",
-    "NGO programs India",
+    "Be the Spark",
+    "Each One Teach One",
+    "NGO programmes India",
   ],
   alternates: {
     canonical: "https://edignitengo.org/programs",
   },
   openGraph: {
-    title: "Our Programs — Edignite NGO",
+    title: "Our Programmes — Edignite NGO",
     description:
-      "From mentorship and creative arts to online sessions and school admissions, Edignite runs 7+ programs empowering 500+ children in Surat.",
+      "Be the Spark and Each One Teach One: mentorship programmes for children in Surat, coming soon from Edignite.",
     url: "https://edignitengo.org/programs",
     type: "website",
   },
