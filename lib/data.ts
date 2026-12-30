@@ -29,6 +29,10 @@ export const sparkFacilitator = {
   linkedin: "https://www.linkedin.com/in/tushar-patel-603b65/",
 };
 
+export const sparkCoordinator = {
+  image: "/be-the-spark/amrita-sharma.jpg",
+};
+
 export type InitiativeKey =
   | "mentorship"
   | "creativeArts"

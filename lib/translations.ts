@@ -99,6 +99,14 @@ export const translations = {
         bio3: "Today, from his home in Los Angeles, he meets students in Valsad, Delhi, Vadodara and Surat over video calls. He brings an MBA, an MS in Computer Science and 7+ years of mentoring to these conversations, but what he offers first is simple: someone who listens and believes in them. We at Edignite are grateful to help his vision reach more students.",
         linkedin: "Connect on LinkedIn",
       },
+      coordinator: {
+        title: "Meet the Core Advisor and Coordinator",
+        name: "Ms. Amrita Sharma",
+        lead: "Ms. Sharma guides Be the Spark and supports the people who bring it to life.",
+        bio1: "An educator, mentor, and lifelong learner, Amrita brings with her over 30 years of rich experience in educating, tutoring, and counseling students across various Indian educational boards, as well as the International Baccalaureate (IB) curriculum in Surat. She started her career as a computer programmer and trainer in Delhi and then transitioned to building digital proficiency of school students in Surat. Today, she works with students across the globe, offering tailored academic support while nurturing their curiosity, confidence, and overall development.",
+        bio2: "Her passion for understanding and nurturing young minds extends beyond academics. She is affiliated with a regional psychology clinic where she works to counsel students with special needs and has also raised awareness of mental health challenges among students at various schools in Surat.",
+        bio3: "She strongly believes that every student has unique potential and that the right guidance, encouragement and understanding can make a lasting difference.",
+      },
       about: {
         title: "Mentoring, not tutoring",
         text: "A tutor helps a student pass the next test. A mentor helps build the person who will face every test after that. No grades and no exams, just someone who believes in them.",
@@ -431,6 +439,14 @@ export const translations = {
         bio2: "કોર્પોરેટ ક્ષેત્રમાં 28+ વર્ષના અનુભવ પછી, હવે તેઓ પોતાનો સમય વિદ્યાર્થીઓને માર્ગદર્શન આપવામાં સમર્પિત કરે છે. અમેરિકામાં Big Brothers Big Sisters of Orange County ના સ્વયંસેવક તરીકે, તેમણે એક શરમાળ બાળકને ધીમે ધીમે ખીલતું અને આત્મવિશ્વાસુ યુવા વ્યક્તિ બનતું જોયું.",
         bio3: "આજે, લોસ એન્જલસના પોતાના ઘરેથી, તેઓ વલસાડ, દિલ્હી, વડોદરા અને સુરતના વિદ્યાર્થીઓને વિડિયો કોલ પર મળે છે. આ વાતચીતમાં તેઓ MBA, કમ્પ્યુટર સાયન્સમાં MS અને 7+ વર્ષના માર્ગદર્શનનો અનુભવ લઈને આવે છે, પણ સૌથી પહેલાં તેઓ જે આપે છે તે સરળ છે: ધ્યાનથી સાંભળનાર અને વિશ્વાસ રાખનાર એક વ્યક્તિ. તેમનું વિઝન વધુ વિદ્યાર્થીઓ સુધી પહોંચાડવામાં સહભાગી થવા બદલ અમે એડિગ્નાઇટમાં આભારી છીએ.",
         linkedin: "LinkedIn પર જોડાઓ",
+      },
+      coordinator: {
+        title: "મુખ્ય સલાહકાર અને સંયોજકને મળો",
+        name: "સુશ્રી અમૃતા શર્મા",
+        lead: "સુશ્રી શર્મા બી ધ સ્પાર્કને માર્ગદર્શન આપે છે અને તેને સાકાર કરનારા લોકોને સહયોગ આપે છે.",
+        bio1: "શિક્ષિકા, માર્ગદર્શક અને આજીવન શીખતા રહેનાર અમૃતા, સુરતમાં વિવિધ ભારતીય શિક્ષણ બોર્ડ તેમજ ઇન્ટરનેશનલ બેકાલોરિએટ (IB) અભ્યાસક્રમના વિદ્યાર્થીઓને ભણાવવાનો, ટ્યુશન આપવાનો અને કાઉન્સેલિંગ કરવાનો 30 વર્ષથી વધુનો સમૃદ્ધ અનુભવ ધરાવે છે. તેમણે દિલ્હીમાં કમ્પ્યુટર પ્રોગ્રામર અને ટ્રેનર તરીકે કારકિર્દી શરૂ કરી અને ત્યાર બાદ સુરતના શાળાના વિદ્યાર્થીઓમાં ડિજિટલ કૌશલ્ય વિકસાવવાનું કાર્ય અપનાવ્યું. આજે તેઓ વિશ્વભરના વિદ્યાર્થીઓ સાથે કામ કરે છે અને તેમની જિજ્ઞાસા, આત્મવિશ્વાસ અને સર્વાંગી વિકાસને પોષવાની સાથે દરેકની જરૂરિયાત મુજબ શૈક્ષણિક સહાય આપે છે.",
+        bio2: "યુવા મનને સમજવાની અને તેમને ખીલવવાની તેમની લગન અભ્યાસ પૂરતી મર્યાદિત નથી. તેઓ એક પ્રાદેશિક મનોવિજ્ઞાન ક્લિનિક સાથે જોડાયેલાં છે, જ્યાં તેઓ વિશેષ જરૂરિયાત ધરાવતા વિદ્યાર્થીઓનું કાઉન્સેલિંગ કરે છે. તેમણે સુરતની વિવિધ શાળાઓમાં વિદ્યાર્થીઓના માનસિક સ્વાસ્થ્યના પડકારો અંગે જાગૃતિ પણ ફેલાવી છે.",
+        bio3: "તેઓ દૃઢપણે માને છે કે દરેક વિદ્યાર્થીમાં અનોખી ક્ષમતા છે, અને યોગ્ય માર્ગદર્શન, પ્રોત્સાહન અને સમજણ કાયમી પરિવર્તન લાવી શકે છે.",
       },
       about: {
         title: "ટ્યુશન નહીં, માર્ગદર્શન",

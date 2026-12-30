@@ -21,7 +21,7 @@ import {
 } from "lucide-react";
 import { Signup, type SignupKind } from "@/components/be-the-spark/signup";
 import { Button } from "@/components/ui/button";
-import { sparkFacilitator } from "@/lib/data";
+import { sparkCoordinator, sparkFacilitator } from "@/lib/data";
 import { useLanguage } from "@/lib/language-context";
 import { cn } from "@/lib/utils";
 
@@ -276,6 +276,28 @@ export function BeTheSpark() {
               >
                 {s("facilitator.linkedin")}
               </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="coordinator" className="pb-16 md:pb-24 bg-background scroll-mt-16">
+        <div className="container mx-auto px-4">
+          <SectionHeading title={s("coordinator.title")} />
+          <div className="max-w-7xl mx-auto grid md:grid-cols-[1fr_240px] lg:grid-cols-[1fr_320px] gap-8 md:gap-10 items-center">
+            <Image
+              src={sparkCoordinator.image}
+              alt={s("coordinator.name")}
+              width={320}
+              height={400}
+              className="w-60 lg:w-80 aspect-[4/5] object-cover rounded-2xl mx-auto md:order-last"
+            />
+            <div className="space-y-4 text-muted-foreground leading-relaxed">
+              <h3 className="text-2xl font-bold text-foreground">{s("coordinator.name")}</h3>
+              <p className="text-lg text-foreground">{s("coordinator.lead")}</p>
+              <p>{s("coordinator.bio1")}</p>
+              <p>{s("coordinator.bio2")}</p>
+              <p>{s("coordinator.bio3")}</p>
             </div>
           </div>
         </div>
