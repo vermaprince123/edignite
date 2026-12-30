@@ -4,7 +4,7 @@ export const ngoInfo = {
   name: "Edignite",
   tagline: "HOPE FOR OTHERS",
   mission:
-    "Ed-Ignite - as the name suggests, 'igniting' a spark of 'education' amongst the underprivileged kids - thus achieving Dr. APJ Adbul Kalam's dream of an educated India",
+    "Ed-Ignite - as the name suggests, 'igniting' a spark of 'education' amongst the underprivileged kids - thus achieving Dr. APJ Abdul Kalam's dream of an educated India",
   vision:
     "A world where every child, regardless of their background, has access to quality education and opportunities to realize their full potential, creating an educated and empowered communities and world.",
   email: "edignitengo@gmail.com",
@@ -17,7 +17,7 @@ export const ngoInfo = {
   facebook: "https://www.facebook.com/socialindiagroup.in/",
   volunteerForm: "https://bit.ly/Edignite_Joining_Form",
   kalamQuote:
-    "Education is the most powerful weapon which you can use to change the world.",
+    "The ignited mind of the youth is the most powerful resource on the earth, under the earth and above the earth.",
 };
 
 // Titles and text for programmes, initiatives and past events live in

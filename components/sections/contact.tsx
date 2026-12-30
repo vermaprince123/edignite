@@ -7,7 +7,7 @@ import * as z from "zod";
 import { useState, useRef } from "react";
 import HCaptcha from "@hcaptcha/react-hcaptcha";
 import Image from "next/image";
-import { Mail, Phone, MapPin, Send, MessageSquare, User, Clock, CheckCircle, XCircle, Star } from "lucide-react";
+import { Mail, Phone, MapPin, Send, MessageSquare, User, Instagram, CheckCircle, XCircle, Star } from "lucide-react";
 import { ngoInfo } from "@/lib/data";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -178,24 +178,24 @@ export function Contact() {
                     <MapPin className="h-5 w-5 text-primary" />
                   </div>
                   <div>
-                    <p className="font-semibold text-foreground mb-1">Address</p>
-                    <p className="text-muted-foreground text-sm">{ngoInfo.address}</p>
+                    <p className="font-semibold text-foreground mb-1">{t("contact.address")}</p>
+                    <p className="text-muted-foreground text-sm">{t("contact.addressText")}</p>
                   </div>
                 </div>
-              </CardContent>
-            </Card>
-
-            <Card className="border bg-muted/50">
-              <CardContent className="p-6">
                 <div className="flex items-start gap-4">
-                  <Clock className="h-5 w-5 text-primary mt-0.5" />
+                  <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
+                    <Instagram className="h-5 w-5 text-primary" />
+                  </div>
                   <div>
-                    <h3 className="font-semibold mb-3">{t("contact.officeHours")}</h3>
-                    <div className="text-sm text-muted-foreground space-y-1">
-                      <p>{t("contact.mondayFriday")}</p>
-                      <p>{t("contact.saturday")}</p>
-                      <p>{t("contact.sunday")}</p>
-                    </div>
+                    <p className="font-semibold text-foreground mb-1">{t("contact.instagram")}</p>
+                    <a
+                      href={ngoInfo.instagram}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-muted-foreground hover:text-primary transition-colors text-sm"
+                    >
+                      @ed_ignite
+                    </a>
                   </div>
                 </div>
               </CardContent>
@@ -205,19 +205,19 @@ export function Contact() {
               <CardContent className="p-6 flex flex-col items-center text-center gap-4">
                 <div className="flex items-center gap-2">
                   <Star className="h-5 w-5 fill-yellow-400 text-yellow-400" />
-                  <h3 className="font-semibold text-lg">Rate Us on Google</h3>
+                  <h3 className="font-semibold text-lg">{t("contact.rateUs")}</h3>
                 </div>
                 <p className="text-sm text-muted-foreground">
-                  Scan the QR code to leave us a review on Google and help more people discover our work.
+                  {t("contact.rateUsText")}
                 </p>
                 <Image
                   src="/google-review-qr.png"
-                  alt="Scan to review Edignite Educational and Charitable Trust on Google"
+                  alt={t("contact.rateUsAlt")}
                   width={200}
                   height={200}
                   className="rounded-xl"
                 />
-                <p className="text-xs text-muted-foreground font-medium">Edignite Educational and Charitable Trust</p>
+                <p className="text-xs text-muted-foreground font-medium">{t("contact.trustName")}</p>
               </CardContent>
             </Card>
           </motion.div>
