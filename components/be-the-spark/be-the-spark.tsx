@@ -97,44 +97,65 @@ export function BeTheSpark() {
   return (
     <>
       <section className="bg-[#0b2447] bg-[radial-gradient(circle_at_85%_10%,#7c5a1a_0,transparent_38%)] text-white py-10 md:py-20">
-        <div className="container mx-auto px-4 max-w-6xl grid gap-x-12 gap-y-6 md:grid-cols-[1.45fr_1fr]">
-          <div className="md:self-end">
+        <div className="container mx-auto px-4 max-w-6xl grid gap-x-12 gap-y-6 lg:grid-cols-[1.25fr_1fr]">
+          <div className="lg:self-end">
             <h1 className="text-5xl md:text-7xl font-bold text-amber-400">{s("title")}</h1>
             <p className="text-xl md:text-3xl font-semibold mt-3 mb-4">{s("tagline")}</p>
             <p className="md:text-lg text-slate-300 leading-relaxed max-w-xl">{s("summary")}</p>
           </div>
 
-          <aside className="md:row-span-2 md:self-center flex items-center gap-4 md:block md:text-center rounded-2xl border border-amber-400/45 bg-white/10 p-4 md:p-7">
-            <Image
-              src={sparkFacilitator.image}
-              alt={s("facilitator.name")}
-              width={176}
-              height={176}
-              priority
-              className="h-24 w-24 md:h-44 md:w-44 shrink-0 md:mx-auto md:mb-4 rounded-full object-cover border-4 border-amber-400"
-            />
-            <div>
-              <p className="text-xs md:text-sm font-medium text-amber-300">
-                {s("facilitator.credit")}
-              </p>
-              <p className="text-2xl md:text-3xl font-bold leading-tight mt-1">
-                {s("facilitator.name")}
-              </p>
-              <ul className="mt-3 space-y-1.5 md:mt-4 md:border-t md:border-white/15 md:pt-4 text-sm md:text-base text-slate-200">
-                <li className="flex items-center gap-2 md:justify-center">
-                  <MapPin className="h-4 w-4 shrink-0 text-amber-400" />
-                  {s("facilitator.role")}
-                </li>
-                <li className="flex items-center gap-2 md:justify-center">
-                  <Briefcase className="h-4 w-4 shrink-0 text-amber-400" />
-                  {s("facilitator.experience")}
-                </li>
-              </ul>
+          <aside className="lg:row-span-2 lg:self-center space-y-3">
+            <div className="flex items-center gap-4 md:gap-5 rounded-2xl border border-amber-400/45 bg-white/10 p-4 md:px-6 md:py-7">
+              <Image
+                src={sparkFacilitator.image}
+                alt={s("facilitator.name")}
+                width={128}
+                height={128}
+                priority
+                className="h-24 w-24 md:h-32 md:w-32 shrink-0 rounded-full object-cover border-4 border-amber-400"
+              />
+              <div>
+                <p className="text-xs xl:text-sm font-medium text-amber-300">
+                  {s("facilitator.credit")}
+                </p>
+                <p className="text-2xl xl:text-3xl font-bold leading-tight mt-1">
+                  {s("facilitator.name")}
+                </p>
+                <ul className="mt-3 space-y-1.5 text-sm text-slate-200">
+                  <li className="flex items-center gap-2">
+                    <MapPin className="h-4 w-4 shrink-0 text-amber-400" />
+                    {s("facilitator.role")}
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <Briefcase className="h-4 w-4 shrink-0 text-amber-400" />
+                    {s("facilitator.experience")}
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div className="flex items-center gap-4 rounded-2xl border border-white/20 bg-white/5 p-4 md:px-6 md:py-5">
+              <Image
+                src={sparkCoordinator.image}
+                alt={s("coordinator.name")}
+                width={80}
+                height={80}
+                className="h-16 w-16 md:h-20 md:w-20 shrink-0 rounded-full object-cover object-[50%_30%] border-2 border-amber-400"
+              />
+              <div>
+                <p className="text-xs xl:text-sm font-medium text-amber-300">
+                  {s("coordinator.credit")}
+                </p>
+                <p className="text-lg md:text-xl font-bold leading-tight mt-1">
+                  {s("coordinator.name")}
+                </p>
+              </div>
+            </div>
+            <div className="text-center">
               <a
                 href="#facilitator"
-                className="group mt-3 md:mt-5 inline-flex items-center gap-1.5 rounded-full bg-white/10 px-4 py-1.5 text-sm font-medium text-white transition-colors hover:bg-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
+                className="group inline-flex items-center gap-1.5 rounded-full bg-white/10 px-5 py-2 text-sm font-medium text-white transition-colors hover:bg-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
               >
-                {s("facilitator.readMore")}
+                {s("cta.team")}
                 <ArrowDown className="h-4 w-4 transition-transform group-hover:translate-y-0.5" />
               </a>
             </div>
